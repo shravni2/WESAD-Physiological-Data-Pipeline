@@ -1,0 +1,14 @@
+# Notebook and Streamlit inference dependencies
+# scikit-learn version explicitly shown in the notebook; regenerate
+# serialized artifacts in the same environment before inference.
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn==1.6.1
+imbalanced-learn==0.13.0
+opendatasets
+tqdm
+streamlit
+notebook
